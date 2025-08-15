@@ -5,6 +5,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.12](https://img.shields.io/badge/python-3.12-blue.svg)](https://www.python.org/downloads/release/python-3120/)
 
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/tomekkorbak/oura-mcp-server)](https://archestra.ai/mcp-catalog/tomekkorbak__oura-mcp-server)
+
 A [Model Context Protocol](https://modelcontextprotocol.io/introduction) (MCP) server that provides access to the Oura API. It allows language models to query sleep, readiness, and resilience data from Oura API.
 
 ## Available Tools
